@@ -1,0 +1,18 @@
+name: guard
+
+on: [push, pull_request]
+
+jobs:
+  no-local-notes:
+    name: local notes are never tracked
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if any file under notes/ is tracked
+        run: |
+          tracked=$(git ls-files notes/)
+          if [ -n "$tracked" ]; then
+            echo "notes/ files are tracked:"
+            echo "$tracked"
+            exit 1
+          fi
