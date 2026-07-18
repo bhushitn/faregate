@@ -29,3 +29,4 @@ data/proposals/
 data/audit_log.jsonl
 data/litellm.faregate.yaml
 data/judge_results/
+.playwright-cli/

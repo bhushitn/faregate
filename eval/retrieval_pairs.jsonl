@@ -1,0 +1,45 @@
+{"question": "What does Claude Fable 5 cost per million input tokens?", "doc_url_contains": "about-claude/pricing", "answer_contains": "$10 / MTok"}
+{"question": "What is the output token price for Claude Opus 4.8?", "doc_url_contains": "about-claude/pricing", "answer_contains": "$25 / MTok"}
+{"question": "How much do prompt cache hits cost relative to the base input price?", "doc_url_contains": "claude.com", "answer_contains": "0.1x"}
+{"question": "What is the cost multiplier for a 5-minute cache write?", "doc_url_contains": "claude.com", "answer_contains": "1.25"}
+{"question": "What is the cost multiplier for a 1-hour cache write?", "doc_url_contains": "claude.com", "answer_contains": "2x base input price"}
+{"question": "How much does Claude Haiku 4.5 cost for input tokens?", "doc_url_contains": "claude.com", "answer_contains": "$1 / MTok"}
+{"question": "What discount does the Anthropic Batch API give on token prices?", "doc_url_contains": "claude.com", "answer_contains": "50%"}
+{"question": "What is Claude Sonnet 5 introductory pricing per million input tokens before September 2026?", "doc_url_contains": "about-claude/pricing", "answer_contains": "$2 / MTok"}
+{"question": "What billing unit does Claude Platform on AWS use?", "doc_url_contains": "about-claude/pricing", "answer_contains": "Claude Consumption Unit"}
+{"question": "What is the fixed price of one Claude Consumption Unit?", "doc_url_contains": "about-claude/pricing", "answer_contains": "$0.01 per CCU"}
+{"question": "Do regional Anthropic endpoints cost more than global endpoints?", "doc_url_contains": "about-claude/pricing", "answer_contains": "10% premium"}
+{"question": "After how many cache reads does 5-minute prompt caching pay off?", "doc_url_contains": "claude.com", "answer_contains": "one cache read"}
+{"question": "How much more tokens does the newer Claude tokenizer produce for the same text?", "doc_url_contains": "claude.com", "answer_contains": "30% more tokens"}
+{"question": "What did the deprecated Claude Opus 4.1 cost per million input tokens?", "doc_url_contains": "about-claude/pricing", "answer_contains": "$15 / MTok"}
+{"question": "What does Claude Haiku 3.5 cost for output tokens?", "doc_url_contains": "about-claude/pricing", "answer_contains": "$4 / MTok"}
+{"question": "What is the context window of Claude Fable 5?", "doc_url_contains": "models/overview", "answer_contains": "1M tokens"}
+{"question": "What is the maximum output token limit for Claude Haiku 4.5?", "doc_url_contains": "models/overview", "answer_contains": "64k tokens"}
+{"question": "What is the Claude API model ID for Claude Opus 4.8?", "doc_url_contains": "models/overview", "answer_contains": "claude-opus-4-8"}
+{"question": "What is the AWS Bedrock model ID for Claude Sonnet 5?", "doc_url_contains": "models/overview", "answer_contains": "anthropic.claude-sonnet-5"}
+{"question": "Which Claude model is described as the fastest with near-frontier intelligence?", "doc_url_contains": "models/overview", "answer_contains": "near-frontier intelligence"}
+{"question": "What is the training data cutoff for Claude Opus 4.8?", "doc_url_contains": "models/overview", "answer_contains": "Jan 2026"}
+{"question": "Is adaptive thinking always on for Claude Fable 5?", "doc_url_contains": "models/overview", "answer_contains": "always on"}
+{"question": "What is the maximum output length for Claude Sonnet 5?", "doc_url_contains": "models/overview", "answer_contains": "128k tokens"}
+{"question": "What is context rot in language models?", "doc_url_contains": "context-windows", "answer_contains": "context rot"}
+{"question": "What is the primary strategy for managing context in long running conversations?", "doc_url_contains": "context-windows", "answer_contains": "compaction"}
+{"question": "Does the model's own response count toward the context window?", "doc_url_contains": "context-windows", "answer_contains": "including the response itself"}
+{"question": "What is the default lifetime of the Anthropic prompt cache?", "doc_url_contains": "prompt-caching", "answer_contains": "5-minute"}
+{"question": "Does refreshing cached content cost anything extra?", "doc_url_contains": "prompt-caching", "answer_contains": "refreshed for no additional cost"}
+{"question": "What is the maximum number of requests in a single message batch?", "doc_url_contains": "batch-processing", "answer_contains": "100,000"}
+{"question": "What is the maximum size in megabytes of a message batch?", "doc_url_contains": "batch-processing", "answer_contains": "256 MB"}
+{"question": "How long are Anthropic batch results available for download?", "doc_url_contains": "batch-processing", "answer_contains": "29 days"}
+{"question": "When do Anthropic message batches expire?", "doc_url_contains": "batch-processing", "answer_contains": "24 hours"}
+{"question": "How quickly do most Anthropic message batches complete?", "doc_url_contains": "batch-processing", "answer_contains": "1 hour"}
+{"question": "Are you billed for expired batch requests?", "doc_url_contains": "batch-processing", "answer_contains": "not be billed"}
+{"question": "What does grok-4.5 cost per million output tokens?", "doc_url_contains": "x.ai", "answer_contains": "$6.00"}
+{"question": "What is the context window of grok-4.3?", "doc_url_contains": "x.ai", "answer_contains": "1M"}
+{"question": "How much does xAI charge for cached input on grok-4.3?", "doc_url_contains": "x.ai", "answer_contains": "$0.20"}
+{"question": "What happens to xAI billing when a prompt reaches the long context threshold?", "doc_url_contains": "x.ai", "answer_contains": "billed at the higher rate"}
+{"question": "How much does grok-imagine-video cost per second?", "doc_url_contains": "x.ai", "answer_contains": "$0.050 / sec"}
+{"question": "What does xAI text to speech cost per million characters?", "doc_url_contains": "x.ai", "answer_contains": "$15.00 / 1M chars"}
+{"question": "What is the price per image for grok-imagine-image?", "doc_url_contains": "x.ai", "answer_contains": "$0.02 / image"}
+{"question": "What does xAI realtime voice mode cost per hour?", "doc_url_contains": "x.ai", "answer_contains": "$3.00 / hr"}
+{"question": "What is the context window of grok-build?", "doc_url_contains": "x.ai", "answer_contains": "256k"}
+{"question": "How much is xAI speech to text transcription via REST?", "doc_url_contains": "x.ai", "answer_contains": "$0.10 / hr"}
+{"question": "What does grok-4.5 input cost for prompts over 200k tokens?", "doc_url_contains": "x.ai", "answer_contains": "$4.00"}

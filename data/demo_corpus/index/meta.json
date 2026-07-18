@@ -1,0 +1,6 @@
+{
+  "model": "BAAI/bge-small-en-v1.5",
+  "knowledge_version": "728df3d7048e",
+  "knowledge_as_of": "20260718T090515Z",
+  "n_chunks": 259
+}

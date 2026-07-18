@@ -1,0 +1,324 @@
+{"id": "cls000", "text": "Why was I charged twice this month for Acme CRM?", "label": "billing"}
+{"id": "cls001", "text": "Why was I charged twice this month for Northwind BI?", "label": "billing"}
+{"id": "cls002", "text": "Why was I charged twice this month for Zephyr Mail?", "label": "billing"}
+{"id": "cls003", "text": "Why was I charged twice this month for Juniper Docs?", "label": "billing"}
+{"id": "cls004", "text": "Why was I charged twice this month for Cobalt Pay?", "label": "billing"}
+{"id": "cls005", "text": "Why was I charged twice this month for Marble HR?", "label": "billing"}
+{"id": "cls006", "text": "My invoice for Acme CRM shows the wrong amount.", "label": "billing"}
+{"id": "cls007", "text": "My invoice for Northwind BI shows the wrong amount.", "label": "billing"}
+{"id": "cls008", "text": "My invoice for Zephyr Mail shows the wrong amount.", "label": "billing"}
+{"id": "cls009", "text": "My invoice for Juniper Docs shows the wrong amount.", "label": "billing"}
+{"id": "cls010", "text": "My invoice for Cobalt Pay shows the wrong amount.", "label": "billing"}
+{"id": "cls011", "text": "My invoice for Marble HR shows the wrong amount.", "label": "billing"}
+{"id": "cls012", "text": "I need a refund on my last Acme CRM payment.", "label": "billing"}
+{"id": "cls013", "text": "I need a refund on my last Northwind BI payment.", "label": "billing"}
+{"id": "cls014", "text": "I need a refund on my last Zephyr Mail payment.", "label": "billing"}
+{"id": "cls015", "text": "I need a refund on my last Juniper Docs payment.", "label": "billing"}
+{"id": "cls016", "text": "I need a refund on my last Cobalt Pay payment.", "label": "billing"}
+{"id": "cls017", "text": "I need a refund on my last Marble HR payment.", "label": "billing"}
+{"id": "cls018", "text": "The price on my Acme CRM bill went up without notice.", "label": "billing"}
+{"id": "cls019", "text": "The price on my Northwind BI bill went up without notice.", "label": "billing"}
+{"id": "cls020", "text": "The price on my Zephyr Mail bill went up without notice.", "label": "billing"}
+{"id": "cls021", "text": "The price on my Juniper Docs bill went up without notice.", "label": "billing"}
+{"id": "cls022", "text": "The price on my Cobalt Pay bill went up without notice.", "label": "billing"}
+{"id": "cls023", "text": "The price on my Marble HR bill went up without notice.", "label": "billing"}
+{"id": "cls024", "text": "Can I get a receipt for my Acme CRM purchase in March?", "label": "billing"}
+{"id": "cls025", "text": "Can I get a receipt for my Northwind BI purchase in March?", "label": "billing"}
+{"id": "cls026", "text": "Can I get a receipt for my Zephyr Mail purchase in March?", "label": "billing"}
+{"id": "cls027", "text": "Can I get a receipt for my Juniper Docs purchase in March?", "label": "billing"}
+{"id": "cls028", "text": "Can I get a receipt for my Cobalt Pay purchase in March?", "label": "billing"}
+{"id": "cls029", "text": "Can I get a receipt for my Marble HR purchase in March?", "label": "billing"}
+{"id": "cls030", "text": "My Acme CRM payment failed but I was still billed.", "label": "billing"}
+{"id": "cls031", "text": "My Northwind BI payment failed but I was still billed.", "label": "billing"}
+{"id": "cls032", "text": "My Zephyr Mail payment failed but I was still billed.", "label": "billing"}
+{"id": "cls033", "text": "My Juniper Docs payment failed but I was still billed.", "label": "billing"}
+{"id": "cls034", "text": "My Cobalt Pay payment failed but I was still billed.", "label": "billing"}
+{"id": "cls035", "text": "My Marble HR payment failed but I was still billed.", "label": "billing"}
+{"id": "cls036", "text": "Does Acme CRM charge VAT for EU customers?", "label": "billing"}
+{"id": "cls037", "text": "Does Northwind BI charge VAT for EU customers?", "label": "billing"}
+{"id": "cls038", "text": "Does Zephyr Mail charge VAT for EU customers?", "label": "billing"}
+{"id": "cls039", "text": "Does Juniper Docs charge VAT for EU customers?", "label": "billing"}
+{"id": "cls040", "text": "Does Cobalt Pay charge VAT for EU customers?", "label": "billing"}
+{"id": "cls041", "text": "Does Marble HR charge VAT for EU customers?", "label": "billing"}
+{"id": "cls042", "text": "Why does my Acme CRM statement show a proration line?", "label": "billing"}
+{"id": "cls043", "text": "Why does my Northwind BI statement show a proration line?", "label": "billing"}
+{"id": "cls044", "text": "Why does my Zephyr Mail statement show a proration line?", "label": "billing"}
+{"id": "cls045", "text": "Why does my Juniper Docs statement show a proration line?", "label": "billing"}
+{"id": "cls046", "text": "Why does my Cobalt Pay statement show a proration line?", "label": "billing"}
+{"id": "cls047", "text": "Why does my Marble HR statement show a proration line?", "label": "billing"}
+{"id": "cls048", "text": "I was billed after applying the Acme CRM promo code.", "label": "billing"}
+{"id": "cls049", "text": "I was billed after applying the Northwind BI promo code.", "label": "billing"}
+{"id": "cls050", "text": "I was billed after applying the Zephyr Mail promo code.", "label": "billing"}
+{"id": "cls051", "text": "I was billed after applying the Juniper Docs promo code.", "label": "billing"}
+{"id": "cls052", "text": "I was billed after applying the Cobalt Pay promo code.", "label": "billing"}
+{"id": "cls053", "text": "I was billed after applying the Marble HR promo code.", "label": "billing"}
+{"id": "cls054", "text": "Acme CRM crashes every time I open the export screen.", "label": "bug"}
+{"id": "cls055", "text": "Northwind BI crashes every time I open the export screen.", "label": "bug"}
+{"id": "cls056", "text": "Zephyr Mail crashes every time I open the export screen.", "label": "bug"}
+{"id": "cls057", "text": "Juniper Docs crashes every time I open the export screen.", "label": "bug"}
+{"id": "cls058", "text": "Cobalt Pay crashes every time I open the export screen.", "label": "bug"}
+{"id": "cls059", "text": "Marble HR crashes every time I open the export screen.", "label": "bug"}
+{"id": "cls060", "text": "Getting a 500 error from Acme CRM since this morning.", "label": "bug"}
+{"id": "cls061", "text": "Getting a 500 error from Northwind BI since this morning.", "label": "bug"}
+{"id": "cls062", "text": "Getting a 500 error from Zephyr Mail since this morning.", "label": "bug"}
+{"id": "cls063", "text": "Getting a 500 error from Juniper Docs since this morning.", "label": "bug"}
+{"id": "cls064", "text": "Getting a 500 error from Cobalt Pay since this morning.", "label": "bug"}
+{"id": "cls065", "text": "Getting a 500 error from Marble HR since this morning.", "label": "bug"}
+{"id": "cls066", "text": "The Acme CRM dashboard shows stale numbers after refresh.", "label": "bug"}
+{"id": "cls067", "text": "The Northwind BI dashboard shows stale numbers after refresh.", "label": "bug"}
+{"id": "cls068", "text": "The Zephyr Mail dashboard shows stale numbers after refresh.", "label": "bug"}
+{"id": "cls069", "text": "The Juniper Docs dashboard shows stale numbers after refresh.", "label": "bug"}
+{"id": "cls070", "text": "The Cobalt Pay dashboard shows stale numbers after refresh.", "label": "bug"}
+{"id": "cls071", "text": "The Marble HR dashboard shows stale numbers after refresh.", "label": "bug"}
+{"id": "cls072", "text": "Acme CRM login loops back to the sign-in page.", "label": "bug"}
+{"id": "cls073", "text": "Northwind BI login loops back to the sign-in page.", "label": "bug"}
+{"id": "cls074", "text": "Zephyr Mail login loops back to the sign-in page.", "label": "bug"}
+{"id": "cls075", "text": "Juniper Docs login loops back to the sign-in page.", "label": "bug"}
+{"id": "cls076", "text": "Cobalt Pay login loops back to the sign-in page.", "label": "bug"}
+{"id": "cls077", "text": "Marble HR login loops back to the sign-in page.", "label": "bug"}
+{"id": "cls078", "text": "Attachments fail to upload in Acme CRM today.", "label": "bug"}
+{"id": "cls079", "text": "Attachments fail to upload in Northwind BI today.", "label": "bug"}
+{"id": "cls080", "text": "Attachments fail to upload in Zephyr Mail today.", "label": "bug"}
+{"id": "cls081", "text": "Attachments fail to upload in Juniper Docs today.", "label": "bug"}
+{"id": "cls082", "text": "Attachments fail to upload in Cobalt Pay today.", "label": "bug"}
+{"id": "cls083", "text": "Attachments fail to upload in Marble HR today.", "label": "bug"}
+{"id": "cls084", "text": "The Acme CRM mobile app freezes on the settings page.", "label": "bug"}
+{"id": "cls085", "text": "The Northwind BI mobile app freezes on the settings page.", "label": "bug"}
+{"id": "cls086", "text": "The Zephyr Mail mobile app freezes on the settings page.", "label": "bug"}
+{"id": "cls087", "text": "The Juniper Docs mobile app freezes on the settings page.", "label": "bug"}
+{"id": "cls088", "text": "The Cobalt Pay mobile app freezes on the settings page.", "label": "bug"}
+{"id": "cls089", "text": "The Marble HR mobile app freezes on the settings page.", "label": "bug"}
+{"id": "cls090", "text": "Search in Acme CRM returns no results for exact matches.", "label": "bug"}
+{"id": "cls091", "text": "Search in Northwind BI returns no results for exact matches.", "label": "bug"}
+{"id": "cls092", "text": "Search in Zephyr Mail returns no results for exact matches.", "label": "bug"}
+{"id": "cls093", "text": "Search in Juniper Docs returns no results for exact matches.", "label": "bug"}
+{"id": "cls094", "text": "Search in Cobalt Pay returns no results for exact matches.", "label": "bug"}
+{"id": "cls095", "text": "Search in Marble HR returns no results for exact matches.", "label": "bug"}
+{"id": "cls096", "text": "Acme CRM webhooks stopped firing an hour ago.", "label": "bug"}
+{"id": "cls097", "text": "Northwind BI webhooks stopped firing an hour ago.", "label": "bug"}
+{"id": "cls098", "text": "Zephyr Mail webhooks stopped firing an hour ago.", "label": "bug"}
+{"id": "cls099", "text": "Juniper Docs webhooks stopped firing an hour ago.", "label": "bug"}
+{"id": "cls100", "text": "Cobalt Pay webhooks stopped firing an hour ago.", "label": "bug"}
+{"id": "cls101", "text": "Marble HR webhooks stopped firing an hour ago.", "label": "bug"}
+{"id": "cls102", "text": "Timezone handling in Acme CRM reports is off by one day.", "label": "bug"}
+{"id": "cls103", "text": "Timezone handling in Northwind BI reports is off by one day.", "label": "bug"}
+{"id": "cls104", "text": "Timezone handling in Zephyr Mail reports is off by one day.", "label": "bug"}
+{"id": "cls105", "text": "Timezone handling in Juniper Docs reports is off by one day.", "label": "bug"}
+{"id": "cls106", "text": "Timezone handling in Cobalt Pay reports is off by one day.", "label": "bug"}
+{"id": "cls107", "text": "Timezone handling in Marble HR reports is off by one day.", "label": "bug"}
+{"id": "cls108", "text": "Please add dark mode to Acme CRM.", "label": "feature_request"}
+{"id": "cls109", "text": "Please add dark mode to Northwind BI.", "label": "feature_request"}
+{"id": "cls110", "text": "Please add dark mode to Zephyr Mail.", "label": "feature_request"}
+{"id": "cls111", "text": "Please add dark mode to Juniper Docs.", "label": "feature_request"}
+{"id": "cls112", "text": "Please add dark mode to Cobalt Pay.", "label": "feature_request"}
+{"id": "cls113", "text": "Please add dark mode to Marble HR.", "label": "feature_request"}
+{"id": "cls114", "text": "Would love CSV export in Acme CRM reports.", "label": "feature_request"}
+{"id": "cls115", "text": "Would love CSV export in Northwind BI reports.", "label": "feature_request"}
+{"id": "cls116", "text": "Would love CSV export in Zephyr Mail reports.", "label": "feature_request"}
+{"id": "cls117", "text": "Would love CSV export in Juniper Docs reports.", "label": "feature_request"}
+{"id": "cls118", "text": "Would love CSV export in Cobalt Pay reports.", "label": "feature_request"}
+{"id": "cls119", "text": "Would love CSV export in Marble HR reports.", "label": "feature_request"}
+{"id": "cls120", "text": "Can Acme CRM support SSO with Okta?", "label": "feature_request"}
+{"id": "cls121", "text": "Can Northwind BI support SSO with Okta?", "label": "feature_request"}
+{"id": "cls122", "text": "Can Zephyr Mail support SSO with Okta?", "label": "feature_request"}
+{"id": "cls123", "text": "Can Juniper Docs support SSO with Okta?", "label": "feature_request"}
+{"id": "cls124", "text": "Can Cobalt Pay support SSO with Okta?", "label": "feature_request"}
+{"id": "cls125", "text": "Can Marble HR support SSO with Okta?", "label": "feature_request"}
+{"id": "cls126", "text": "It would help if Acme CRM had usage alerts.", "label": "feature_request"}
+{"id": "cls127", "text": "It would help if Northwind BI had usage alerts.", "label": "feature_request"}
+{"id": "cls128", "text": "It would help if Zephyr Mail had usage alerts.", "label": "feature_request"}
+{"id": "cls129", "text": "It would help if Juniper Docs had usage alerts.", "label": "feature_request"}
+{"id": "cls130", "text": "It would help if Cobalt Pay had usage alerts.", "label": "feature_request"}
+{"id": "cls131", "text": "It would help if Marble HR had usage alerts.", "label": "feature_request"}
+{"id": "cls132", "text": "Please support custom fields in Acme CRM forms.", "label": "feature_request"}
+{"id": "cls133", "text": "Please support custom fields in Northwind BI forms.", "label": "feature_request"}
+{"id": "cls134", "text": "Please support custom fields in Zephyr Mail forms.", "label": "feature_request"}
+{"id": "cls135", "text": "Please support custom fields in Juniper Docs forms.", "label": "feature_request"}
+{"id": "cls136", "text": "Please support custom fields in Cobalt Pay forms.", "label": "feature_request"}
+{"id": "cls137", "text": "Please support custom fields in Marble HR forms.", "label": "feature_request"}
+{"id": "cls138", "text": "A Acme CRM Slack integration would be great.", "label": "feature_request"}
+{"id": "cls139", "text": "A Northwind BI Slack integration would be great.", "label": "feature_request"}
+{"id": "cls140", "text": "A Zephyr Mail Slack integration would be great.", "label": "feature_request"}
+{"id": "cls141", "text": "A Juniper Docs Slack integration would be great.", "label": "feature_request"}
+{"id": "cls142", "text": "A Cobalt Pay Slack integration would be great.", "label": "feature_request"}
+{"id": "cls143", "text": "A Marble HR Slack integration would be great.", "label": "feature_request"}
+{"id": "cls144", "text": "Can you add role-based permissions to Acme CRM?", "label": "feature_request"}
+{"id": "cls145", "text": "Can you add role-based permissions to Northwind BI?", "label": "feature_request"}
+{"id": "cls146", "text": "Can you add role-based permissions to Zephyr Mail?", "label": "feature_request"}
+{"id": "cls147", "text": "Can you add role-based permissions to Juniper Docs?", "label": "feature_request"}
+{"id": "cls148", "text": "Can you add role-based permissions to Cobalt Pay?", "label": "feature_request"}
+{"id": "cls149", "text": "Can you add role-based permissions to Marble HR?", "label": "feature_request"}
+{"id": "cls150", "text": "We need an audit log in Acme CRM.", "label": "feature_request"}
+{"id": "cls151", "text": "We need an audit log in Northwind BI.", "label": "feature_request"}
+{"id": "cls152", "text": "We need an audit log in Zephyr Mail.", "label": "feature_request"}
+{"id": "cls153", "text": "We need an audit log in Juniper Docs.", "label": "feature_request"}
+{"id": "cls154", "text": "We need an audit log in Cobalt Pay.", "label": "feature_request"}
+{"id": "cls155", "text": "We need an audit log in Marble HR.", "label": "feature_request"}
+{"id": "cls156", "text": "Bulk editing in Acme CRM would save us hours.", "label": "feature_request"}
+{"id": "cls157", "text": "Bulk editing in Northwind BI would save us hours.", "label": "feature_request"}
+{"id": "cls158", "text": "Bulk editing in Zephyr Mail would save us hours.", "label": "feature_request"}
+{"id": "cls159", "text": "Bulk editing in Juniper Docs would save us hours.", "label": "feature_request"}
+{"id": "cls160", "text": "Bulk editing in Cobalt Pay would save us hours.", "label": "feature_request"}
+{"id": "cls161", "text": "Bulk editing in Marble HR would save us hours.", "label": "feature_request"}
+{"id": "cls162", "text": "How do I change the email on my Acme CRM account?", "label": "account"}
+{"id": "cls163", "text": "How do I change the email on my Northwind BI account?", "label": "account"}
+{"id": "cls164", "text": "How do I change the email on my Zephyr Mail account?", "label": "account"}
+{"id": "cls165", "text": "How do I change the email on my Juniper Docs account?", "label": "account"}
+{"id": "cls166", "text": "How do I change the email on my Cobalt Pay account?", "label": "account"}
+{"id": "cls167", "text": "How do I change the email on my Marble HR account?", "label": "account"}
+{"id": "cls168", "text": "I need to add a teammate to our Acme CRM workspace.", "label": "account"}
+{"id": "cls169", "text": "I need to add a teammate to our Northwind BI workspace.", "label": "account"}
+{"id": "cls170", "text": "I need to add a teammate to our Zephyr Mail workspace.", "label": "account"}
+{"id": "cls171", "text": "I need to add a teammate to our Juniper Docs workspace.", "label": "account"}
+{"id": "cls172", "text": "I need to add a teammate to our Cobalt Pay workspace.", "label": "account"}
+{"id": "cls173", "text": "I need to add a teammate to our Marble HR workspace.", "label": "account"}
+{"id": "cls174", "text": "Please transfer ownership of our Acme CRM org.", "label": "account"}
+{"id": "cls175", "text": "Please transfer ownership of our Northwind BI org.", "label": "account"}
+{"id": "cls176", "text": "Please transfer ownership of our Zephyr Mail org.", "label": "account"}
+{"id": "cls177", "text": "Please transfer ownership of our Juniper Docs org.", "label": "account"}
+{"id": "cls178", "text": "Please transfer ownership of our Cobalt Pay org.", "label": "account"}
+{"id": "cls179", "text": "Please transfer ownership of our Marble HR org.", "label": "account"}
+{"id": "cls180", "text": "How do I enable 2FA on Acme CRM?", "label": "account"}
+{"id": "cls181", "text": "How do I enable 2FA on Northwind BI?", "label": "account"}
+{"id": "cls182", "text": "How do I enable 2FA on Zephyr Mail?", "label": "account"}
+{"id": "cls183", "text": "How do I enable 2FA on Juniper Docs?", "label": "account"}
+{"id": "cls184", "text": "How do I enable 2FA on Cobalt Pay?", "label": "account"}
+{"id": "cls185", "text": "How do I enable 2FA on Marble HR?", "label": "account"}
+{"id": "cls186", "text": "I forgot my Acme CRM password and reset is not arriving.", "label": "account"}
+{"id": "cls187", "text": "I forgot my Northwind BI password and reset is not arriving.", "label": "account"}
+{"id": "cls188", "text": "I forgot my Zephyr Mail password and reset is not arriving.", "label": "account"}
+{"id": "cls189", "text": "I forgot my Juniper Docs password and reset is not arriving.", "label": "account"}
+{"id": "cls190", "text": "I forgot my Cobalt Pay password and reset is not arriving.", "label": "account"}
+{"id": "cls191", "text": "I forgot my Marble HR password and reset is not arriving.", "label": "account"}
+{"id": "cls192", "text": "How do I merge two Acme CRM accounts?", "label": "account"}
+{"id": "cls193", "text": "How do I merge two Northwind BI accounts?", "label": "account"}
+{"id": "cls194", "text": "How do I merge two Zephyr Mail accounts?", "label": "account"}
+{"id": "cls195", "text": "How do I merge two Juniper Docs accounts?", "label": "account"}
+{"id": "cls196", "text": "How do I merge two Cobalt Pay accounts?", "label": "account"}
+{"id": "cls197", "text": "How do I merge two Marble HR accounts?", "label": "account"}
+{"id": "cls198", "text": "Can I change my Acme CRM username?", "label": "account"}
+{"id": "cls199", "text": "Can I change my Northwind BI username?", "label": "account"}
+{"id": "cls200", "text": "Can I change my Zephyr Mail username?", "label": "account"}
+{"id": "cls201", "text": "Can I change my Juniper Docs username?", "label": "account"}
+{"id": "cls202", "text": "Can I change my Cobalt Pay username?", "label": "account"}
+{"id": "cls203", "text": "Can I change my Marble HR username?", "label": "account"}
+{"id": "cls204", "text": "How do I download my Acme CRM data?", "label": "account"}
+{"id": "cls205", "text": "How do I download my Northwind BI data?", "label": "account"}
+{"id": "cls206", "text": "How do I download my Zephyr Mail data?", "label": "account"}
+{"id": "cls207", "text": "How do I download my Juniper Docs data?", "label": "account"}
+{"id": "cls208", "text": "How do I download my Cobalt Pay data?", "label": "account"}
+{"id": "cls209", "text": "How do I download my Marble HR data?", "label": "account"}
+{"id": "cls210", "text": "Where do I manage API keys in Acme CRM?", "label": "account"}
+{"id": "cls211", "text": "Where do I manage API keys in Northwind BI?", "label": "account"}
+{"id": "cls212", "text": "Where do I manage API keys in Zephyr Mail?", "label": "account"}
+{"id": "cls213", "text": "Where do I manage API keys in Juniper Docs?", "label": "account"}
+{"id": "cls214", "text": "Where do I manage API keys in Cobalt Pay?", "label": "account"}
+{"id": "cls215", "text": "Where do I manage API keys in Marble HR?", "label": "account"}
+{"id": "cls216", "text": "I want to cancel my Acme CRM subscription.", "label": "cancellation"}
+{"id": "cls217", "text": "I want to cancel my Northwind BI subscription.", "label": "cancellation"}
+{"id": "cls218", "text": "I want to cancel my Zephyr Mail subscription.", "label": "cancellation"}
+{"id": "cls219", "text": "I want to cancel my Juniper Docs subscription.", "label": "cancellation"}
+{"id": "cls220", "text": "I want to cancel my Cobalt Pay subscription.", "label": "cancellation"}
+{"id": "cls221", "text": "I want to cancel my Marble HR subscription.", "label": "cancellation"}
+{"id": "cls222", "text": "How do I close my Acme CRM account before renewal?", "label": "cancellation"}
+{"id": "cls223", "text": "How do I close my Northwind BI account before renewal?", "label": "cancellation"}
+{"id": "cls224", "text": "How do I close my Zephyr Mail account before renewal?", "label": "cancellation"}
+{"id": "cls225", "text": "How do I close my Juniper Docs account before renewal?", "label": "cancellation"}
+{"id": "cls226", "text": "How do I close my Cobalt Pay account before renewal?", "label": "cancellation"}
+{"id": "cls227", "text": "How do I close my Marble HR account before renewal?", "label": "cancellation"}
+{"id": "cls228", "text": "Please stop auto-renewal on Acme CRM.", "label": "cancellation"}
+{"id": "cls229", "text": "Please stop auto-renewal on Northwind BI.", "label": "cancellation"}
+{"id": "cls230", "text": "Please stop auto-renewal on Zephyr Mail.", "label": "cancellation"}
+{"id": "cls231", "text": "Please stop auto-renewal on Juniper Docs.", "label": "cancellation"}
+{"id": "cls232", "text": "Please stop auto-renewal on Cobalt Pay.", "label": "cancellation"}
+{"id": "cls233", "text": "Please stop auto-renewal on Marble HR.", "label": "cancellation"}
+{"id": "cls234", "text": "We are ending our Acme CRM contract next month.", "label": "cancellation"}
+{"id": "cls235", "text": "We are ending our Northwind BI contract next month.", "label": "cancellation"}
+{"id": "cls236", "text": "We are ending our Zephyr Mail contract next month.", "label": "cancellation"}
+{"id": "cls237", "text": "We are ending our Juniper Docs contract next month.", "label": "cancellation"}
+{"id": "cls238", "text": "We are ending our Cobalt Pay contract next month.", "label": "cancellation"}
+{"id": "cls239", "text": "We are ending our Marble HR contract next month.", "label": "cancellation"}
+{"id": "cls240", "text": "What happens to my data if I cancel Acme CRM?", "label": "cancellation"}
+{"id": "cls241", "text": "What happens to my data if I cancel Northwind BI?", "label": "cancellation"}
+{"id": "cls242", "text": "What happens to my data if I cancel Zephyr Mail?", "label": "cancellation"}
+{"id": "cls243", "text": "What happens to my data if I cancel Juniper Docs?", "label": "cancellation"}
+{"id": "cls244", "text": "What happens to my data if I cancel Cobalt Pay?", "label": "cancellation"}
+{"id": "cls245", "text": "What happens to my data if I cancel Marble HR?", "label": "cancellation"}
+{"id": "cls246", "text": "Is there a fee for cancelling Acme CRM early?", "label": "cancellation"}
+{"id": "cls247", "text": "Is there a fee for cancelling Northwind BI early?", "label": "cancellation"}
+{"id": "cls248", "text": "Is there a fee for cancelling Zephyr Mail early?", "label": "cancellation"}
+{"id": "cls249", "text": "Is there a fee for cancelling Juniper Docs early?", "label": "cancellation"}
+{"id": "cls250", "text": "Is there a fee for cancelling Cobalt Pay early?", "label": "cancellation"}
+{"id": "cls251", "text": "Is there a fee for cancelling Marble HR early?", "label": "cancellation"}
+{"id": "cls252", "text": "Downgrade us to the free Acme CRM tier please.", "label": "cancellation"}
+{"id": "cls253", "text": "Downgrade us to the free Northwind BI tier please.", "label": "cancellation"}
+{"id": "cls254", "text": "Downgrade us to the free Zephyr Mail tier please.", "label": "cancellation"}
+{"id": "cls255", "text": "Downgrade us to the free Juniper Docs tier please.", "label": "cancellation"}
+{"id": "cls256", "text": "Downgrade us to the free Cobalt Pay tier please.", "label": "cancellation"}
+{"id": "cls257", "text": "Downgrade us to the free Marble HR tier please.", "label": "cancellation"}
+{"id": "cls258", "text": "Cancel the extra Acme CRM seats we added.", "label": "cancellation"}
+{"id": "cls259", "text": "Cancel the extra Northwind BI seats we added.", "label": "cancellation"}
+{"id": "cls260", "text": "Cancel the extra Zephyr Mail seats we added.", "label": "cancellation"}
+{"id": "cls261", "text": "Cancel the extra Juniper Docs seats we added.", "label": "cancellation"}
+{"id": "cls262", "text": "Cancel the extra Cobalt Pay seats we added.", "label": "cancellation"}
+{"id": "cls263", "text": "Cancel the extra Marble HR seats we added.", "label": "cancellation"}
+{"id": "cls264", "text": "Our team is moving off Acme CRM; how do we wind down?", "label": "cancellation"}
+{"id": "cls265", "text": "Our team is moving off Northwind BI; how do we wind down?", "label": "cancellation"}
+{"id": "cls266", "text": "Our team is moving off Zephyr Mail; how do we wind down?", "label": "cancellation"}
+{"id": "cls267", "text": "Our team is moving off Juniper Docs; how do we wind down?", "label": "cancellation"}
+{"id": "cls268", "text": "Our team is moving off Cobalt Pay; how do we wind down?", "label": "cancellation"}
+{"id": "cls269", "text": "Our team is moving off Marble HR; how do we wind down?", "label": "cancellation"}
+{"id": "cls270", "text": "Where is the Acme CRM office located?", "label": "other"}
+{"id": "cls271", "text": "Where is the Northwind BI office located?", "label": "other"}
+{"id": "cls272", "text": "Where is the Zephyr Mail office located?", "label": "other"}
+{"id": "cls273", "text": "Where is the Juniper Docs office located?", "label": "other"}
+{"id": "cls274", "text": "Where is the Cobalt Pay office located?", "label": "other"}
+{"id": "cls275", "text": "Where is the Marble HR office located?", "label": "other"}
+{"id": "cls276", "text": "Is Acme CRM hiring support engineers?", "label": "other"}
+{"id": "cls277", "text": "Is Northwind BI hiring support engineers?", "label": "other"}
+{"id": "cls278", "text": "Is Zephyr Mail hiring support engineers?", "label": "other"}
+{"id": "cls279", "text": "Is Juniper Docs hiring support engineers?", "label": "other"}
+{"id": "cls280", "text": "Is Cobalt Pay hiring support engineers?", "label": "other"}
+{"id": "cls281", "text": "Is Marble HR hiring support engineers?", "label": "other"}
+{"id": "cls282", "text": "What is the Acme CRM press contact?", "label": "other"}
+{"id": "cls283", "text": "What is the Northwind BI press contact?", "label": "other"}
+{"id": "cls284", "text": "What is the Zephyr Mail press contact?", "label": "other"}
+{"id": "cls285", "text": "What is the Juniper Docs press contact?", "label": "other"}
+{"id": "cls286", "text": "What is the Cobalt Pay press contact?", "label": "other"}
+{"id": "cls287", "text": "What is the Marble HR press contact?", "label": "other"}
+{"id": "cls288", "text": "Do you have a Acme CRM community forum?", "label": "other"}
+{"id": "cls289", "text": "Do you have a Northwind BI community forum?", "label": "other"}
+{"id": "cls290", "text": "Do you have a Zephyr Mail community forum?", "label": "other"}
+{"id": "cls291", "text": "Do you have a Juniper Docs community forum?", "label": "other"}
+{"id": "cls292", "text": "Do you have a Cobalt Pay community forum?", "label": "other"}
+{"id": "cls293", "text": "Do you have a Marble HR community forum?", "label": "other"}
+{"id": "cls294", "text": "Can I interview someone from Acme CRM for my podcast?", "label": "other"}
+{"id": "cls295", "text": "Can I interview someone from Northwind BI for my podcast?", "label": "other"}
+{"id": "cls296", "text": "Can I interview someone from Zephyr Mail for my podcast?", "label": "other"}
+{"id": "cls297", "text": "Can I interview someone from Juniper Docs for my podcast?", "label": "other"}
+{"id": "cls298", "text": "Can I interview someone from Cobalt Pay for my podcast?", "label": "other"}
+{"id": "cls299", "text": "Can I interview someone from Marble HR for my podcast?", "label": "other"}
+{"id": "cls300", "text": "Does Acme CRM sponsor student hackathons?", "label": "other"}
+{"id": "cls301", "text": "Does Northwind BI sponsor student hackathons?", "label": "other"}
+{"id": "cls302", "text": "Does Zephyr Mail sponsor student hackathons?", "label": "other"}
+{"id": "cls303", "text": "Does Juniper Docs sponsor student hackathons?", "label": "other"}
+{"id": "cls304", "text": "Does Cobalt Pay sponsor student hackathons?", "label": "other"}
+{"id": "cls305", "text": "Does Marble HR sponsor student hackathons?", "label": "other"}
+{"id": "cls306", "text": "What conferences will Acme CRM attend this year?", "label": "other"}
+{"id": "cls307", "text": "What conferences will Northwind BI attend this year?", "label": "other"}
+{"id": "cls308", "text": "What conferences will Zephyr Mail attend this year?", "label": "other"}
+{"id": "cls309", "text": "What conferences will Juniper Docs attend this year?", "label": "other"}
+{"id": "cls310", "text": "What conferences will Cobalt Pay attend this year?", "label": "other"}
+{"id": "cls311", "text": "What conferences will Marble HR attend this year?", "label": "other"}
+{"id": "cls312", "text": "Is there a Acme CRM partner program?", "label": "other"}
+{"id": "cls313", "text": "Is there a Northwind BI partner program?", "label": "other"}
+{"id": "cls314", "text": "Is there a Zephyr Mail partner program?", "label": "other"}
+{"id": "cls315", "text": "Is there a Juniper Docs partner program?", "label": "other"}
+{"id": "cls316", "text": "Is there a Cobalt Pay partner program?", "label": "other"}
+{"id": "cls317", "text": "Is there a Marble HR partner program?", "label": "other"}
+{"id": "cls318", "text": "Who founded Acme CRM and when?", "label": "other"}
+{"id": "cls319", "text": "Who founded Northwind BI and when?", "label": "other"}
+{"id": "cls320", "text": "Who founded Zephyr Mail and when?", "label": "other"}
+{"id": "cls321", "text": "Who founded Juniper Docs and when?", "label": "other"}
+{"id": "cls322", "text": "Who founded Cobalt Pay and when?", "label": "other"}
+{"id": "cls323", "text": "Who founded Marble HR and when?", "label": "other"}
