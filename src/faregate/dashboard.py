@@ -47,8 +47,13 @@ plt.rcParams.update({
 })
 
 
+IMG_FMT = "svg"  # deck.py flips this to "png" to reuse the chart functions
+
+
 def _save(fig: Any, name: str) -> str:
-    fig.savefig(OUT_DIR / name, format="svg", bbox_inches="tight")
+    name = name.replace(".svg", f".{IMG_FMT}")
+    fig.savefig(OUT_DIR / name, format=IMG_FMT, bbox_inches="tight",
+                dpi=200 if IMG_FMT == "png" else "figure")
     plt.close(fig)
     return name
 

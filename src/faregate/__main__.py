@@ -37,6 +37,7 @@ def main() -> None:
         decision.add_argument("--note", default="")
     sub.add_parser("export-litellm", help="write litellm config from approved proposals only")
     sub.add_parser("dashboard", help="build the static dashboard into docs/dashboard/")
+    sub.add_parser("deck", help="build the case-study deck into docs/deck/")
     search = sub.add_parser("search", help="query the index")
     search.add_argument("query")
     search.add_argument("-k", type=int, default=3)
@@ -207,6 +208,11 @@ def main() -> None:
 
         site_path = build()
         print(f"dashboard written to {site_path}")
+
+    elif args.cmd == "deck":
+        from faregate.deck import build as build_deck
+
+        print(f"deck written to {build_deck()}")
 
     elif args.cmd == "search":
         from faregate.retrieval import Index

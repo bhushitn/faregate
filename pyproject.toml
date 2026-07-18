@@ -9,6 +9,7 @@ dependencies = [
     "matplotlib>=3.9",
     "numpy>=1.26",
     "pandas>=2.2",
+    "python-pptx>=1.0",
     "sentence-transformers>=3.0",
 ]
 
@@ -34,6 +35,11 @@ target-version = "py311"
 python_version = "3.12"
 strict = true
 ignore_missing_imports = true
+
+[[tool.mypy.overrides]]
+# python-pptx ships partial stubs; its constructors are untyped.
+module = "faregate.deck"
+disallow_untyped_calls = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
