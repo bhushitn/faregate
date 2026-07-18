@@ -43,3 +43,5 @@ disallow_untyped_calls = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["retrieval: needs the embedding model; run in its own CI job"]
+addopts = "-m 'not retrieval'"
