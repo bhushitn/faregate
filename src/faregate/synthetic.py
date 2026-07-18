@@ -16,7 +16,7 @@ import numpy as np
 
 SEED = 42
 N_DAYS = 60
-START_EPOCH_S = 1_749_600_000  # fixed start so output is fully deterministic
+START_EPOCH_S = 1_779_408_000  # 2026-05-22 UTC; fixed so output is fully deterministic
 
 # (team, task, model, calls/day, prompt lognormal (mu, sigma), completion (mu, sigma))
 # Waste patterns are injected via the model choice and flags below.

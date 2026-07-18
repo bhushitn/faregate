@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faregate: The Price of Thought</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #FCFCFB; color: #1C1C1A; font: 15px/1.55 -apple-system,
+         "Segoe UI", Helvetica, Arial, sans-serif; padding: 48px 20px 80px; }
+  main { max-width: 1060px; margin: 0 auto; }
+  h1 { font-size: 26px; letter-spacing: -0.02em; }
+  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.08em;
+       color: #57534E; margin: 48px 0 16px; border-bottom: 1px solid #E7E5E4;
+       padding-bottom: 6px; }
+  .sub { color: #57534E; margin-top: 6px; }
+  .stamp { font-size: 12.5px; color: #57534E; margin-top: 4px; }
+  .heroes { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 26px; }
+  .hero { border: 1px solid #E7E5E4; border-radius: 8px; padding: 14px 18px;
+          min-width: 200px; background: #fff; }
+  .hero .n { font-size: 24px; font-weight: 700; letter-spacing: -0.01em; }
+  .hero .l { font-size: 12px; color: #57534E; text-transform: uppercase;
+             letter-spacing: 0.06em; margin-top: 2px; }
+  .grid { display: flex; gap: 14px; flex-wrap: wrap; }
+  .card { border: 1px solid #E7E5E4; border-radius: 8px; padding: 16px;
+          background: #fff; flex: 1 1 100%; }
+  .card.half { flex: 1 1 470px; }
+  .card img { max-width: 100%; height: auto; display: block; }
+  .verdict { font-size: 13px; color: #1C1C1A; background: #FCFCFB;
+             border-left: 3px solid #059669; padding: 6px 10px; margin-top: 10px; }
+  table { border-collapse: collapse; width: 100%; font-size: 12.5px;
+          margin-top: 10px; overflow-x: auto; display: block; }
+  th, td { text-align: left; padding: 5px 10px; border-bottom: 1px solid #E7E5E4;
+           white-space: nowrap; }
+  th { color: #57534E; font-weight: 600; }
+  td:last-child { white-space: normal; min-width: 260px; }
+  details summary { cursor: pointer; font-size: 12.5px; color: #57534E;
+                    margin-top: 8px; }
+  .note { font-size: 12.5px; color: #57534E; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Faregate: The Price of Thought</h1>
+  <p class="sub">Every token pays a fare; know what you are paying for.</p>
+  <p class="stamp">Generated against knowledge version <b>728df3d7048e</b>
+  as of 20260718T090515Z. Demo workload is synthetic (see data/SYNTHETIC.md);
+  demo quality scores are illustrative (see src/faregate/taskevals.py).</p>
+
+  <div class="heroes">
+    <div class="hero"><div class="n">$1,218</div><div class="l">60-day spend</div></div>
+    <div class="hero"><div class="n">$303</div><div class="l">waste identified</div></div>
+    <div class="hero"><div class="n">20</div><div class="l">models priced from corpus</div></div>
+    <div class="hero"><div class="n">5</div><div class="l">waste patterns</div></div>
+  </div>
+
+  <h2>Spend</h2>
+  <div class="grid">
+    <div class="card"><img src="spend_timeseries.svg" alt="daily spend time series"></div>
+    <div class="card half"><img src="spend_by_team.svg" alt="spend by team"></div>
+    <div class="card half"><img src="radar.svg" alt="candidate model profiles"></div>
+  </div>
+
+  <h2>Waste findings</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="findings.svg" alt="waste findings ranked by dollars">
+      <details><summary>calculations</summary><table><thead><tr><th>finding</th><th>dollars</th><th>calculation</th></tr></thead><tbody><tr><td>missing prompt caching</td><td>$90.65</td><td>for each of 1 (model, system prompt) groups with &gt;= 10 uncached repeats of a prefix &gt;= 1024 tokens: (n-1) * prefix_tokens * (input_price - cache_read_price) minus one 5m write premium. Assumes repeats fall within the cache TTL.</td></tr><tr><td>frontier model on trivial task</td><td>$55.53</td><td>sum(cost) of 13856 classification/extraction calls on models with input &gt;= $5.0/MTok ($68.82) minus the same tokens priced at the corpus-cheapest model grok-build-0-1 ($13.29). UPPER BOUND pending Tier 3 quality gate.</td></tr><tr><td>retry storms</td><td>$52.80</td><td>sum(cost) of 2079 failed attempts that were billed before a retry succeeded.</td></tr><tr><td>batch eligible realtime</td><td>$52.50</td><td>5400 batch-tolerant calls submitted realtime, spend $104.99 * corpus batch discount 50%.</td></tr><tr><td>context bloat</td><td>$51.06</td><td>sum over chat calls of max(0, prompt_tokens - 12000) * input_price: history that an assumed compaction cap of 12000 tokens would remove.</td></tr></tbody></table></details>
+    </div>
+  </div>
+
+  <h2>Quality-cost frontier</h2>
+  <div class="grid">
+      <div class="card half">
+        <img src="frontier_classification.svg" alt="cost-quality frontier for classification">
+        <p class="verdict">substitute claude-opus-4-8 with claude-haiku-4-5: quality delta -0.0031, saves $48.71/month</p>
+        <details><summary>data</summary><table><thead><tr><th>model</th><th>$/1k calls</th><th>quality</th><th>CI</th></tr></thead><tbody><tr><td>grok-build-0-1</td><td>$0.9618</td><td>0.926</td><td>[0.895, 0.954]</td></tr><tr><td>claude-haiku-4-5</td><td>$0.9979</td><td>0.997</td><td>[0.991, 1.000]</td></tr><tr><td>grok-4-3</td><td>$1.2022</td><td>0.960</td><td>[0.938, 0.981]</td></tr><tr><td>grok-4-5</td><td>$1.9477</td><td>0.985</td><td>[0.969, 0.997]</td></tr><tr><td>claude-sonnet-5</td><td>$1.9959</td><td>0.985</td><td>[0.969, 0.997]</td></tr><tr><td>claude-opus-4-8</td><td>$4.9897</td><td>1.000</td><td>[1.000, 1.000]</td></tr></tbody></table></details>
+      </div>
+      <div class="card half">
+        <img src="frontier_extraction.svg" alt="cost-quality frontier for extraction">
+        <p class="verdict">keep grok-4-3: no cheaper candidate clears the quality bar</p>
+        <details><summary>data</summary><table><thead><tr><th>model</th><th>$/1k calls</th><th>quality</th><th>CI</th></tr></thead><tbody><tr><td>grok-build-0-1</td><td>$3.0994</td><td>0.873</td><td>[0.847, 0.897]</td></tr><tr><td>grok-4-3</td><td>$3.8742</td><td>0.916</td><td>[0.894, 0.938]</td></tr><tr><td>claude-haiku-4-5</td><td>$4.0436</td><td>0.949</td><td>[0.930, 0.967]</td></tr><tr><td>grok-4-5</td><td>$6.8282</td><td>0.956</td><td>[0.939, 0.970]</td></tr><tr><td>claude-sonnet-5</td><td>$8.0872</td><td>0.969</td><td>[0.957, 0.980]</td></tr><tr><td>claude-opus-4-8</td><td>$20.218</td><td>0.975</td><td>[0.963, 0.986]</td></tr></tbody></table></details>
+      </div></div>
+  <p class="note">Recommendation rule: cheapest Pareto candidate whose quality CI
+  lower bound clears the incumbent minus a stated tolerance. Nothing is applied
+  without a recorded human approval.</p>
+
+  <h2>Open-weight arbitrage: self-hosted Inkling</h2>
+  <div class="grid">
+    <div class="card half"><img src="arbitrage_unit_cost.svg" alt="self-host unit cost vs utilization"></div>
+    <div class="card half"><img src="arbitrage_crossover.svg" alt="break-even volume vs GPU price"></div>
+  </div>
+  <p class="note">crossover_output_mtok_month is the monthly output-token volume (MTok) above which one self-hosted node is cheaper than the API at that GPU price and utilization; null means a single node never breaks even under those inputs. All economic inputs are stated
+  assumptions; no official Inkling throughput exists, so throughput is a parameter.</p>
+
+  <h2>Approval queue</h2>
+  <div class="card"><table><thead><tr><th>id</th><th>status</th><th>task</th><th>change</th><th>monthly delta</th><th>quality delta</th></tr></thead><tbody><tr><td>939a819813e5</td><td>approved</td><td>classification</td><td>claude-opus-4-8 -&gt; claude-haiku-4-5</td><td>$48.71/mo</td><td>-0.0031</td></tr></tbody></table>
+  <p class="note">Approve or reject with the CLI; every decision appends to the
+  audit log with actor, timestamp, and knowledge version.</p></div>
+
+  <h2>Knowledge freshness</h2>
+  <div class="card"><table><thead><tr><th>provider</th><th>source</th><th>last ingest (UTC)</th><th>sha256</th></tr></thead><tbody><tr><td>anthropic</td><td>https://platform.claude.com/docs/en/about-claude/pricing.md</td><td>20260718T090510Z</td><td>dd512bbde856</td></tr><tr><td>anthropic</td><td>https://platform.claude.com/docs/en/about-claude/models/overview.md</td><td>20260718T090510Z</td><td>82da5d9645a3</td></tr><tr><td>anthropic</td><td>https://platform.claude.com/docs/en/build-with-claude/prompt-caching.md</td><td>20260718T090512Z</td><td>0fdef600af66</td></tr><tr><td>anthropic</td><td>https://platform.claude.com/docs/en/build-with-claude/batch-processing.md</td><td>20260718T090513Z</td><td>f5a7aa547f7b</td></tr><tr><td>anthropic</td><td>https://platform.claude.com/docs/en/build-with-claude/context-windows.md</td><td>20260718T090513Z</td><td>28f4528001b8</td></tr><tr><td>xai</td><td>https://docs.x.ai/developers/models.md</td><td>20260718T090514Z</td><td>c8deaaee48a2</td></tr><tr><td>xai</td><td>https://docs.x.ai/developers/pricing.md</td><td>20260718T090515Z</td><td>915a824cfd58</td></tr></tbody></table>
+  <p class="note">Run <code>python -m faregate freshness</code> for a live check
+  against provider pages (order-insensitive hash).</p></div>
+</main>
+</body>
+</html>
